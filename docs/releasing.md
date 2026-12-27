@@ -156,7 +156,8 @@ git -C homebrew-quark push -u origin HEAD
 
 [`README.md`](../deploy/homebrew/tap/README.md) and
 [`update.yml`](../deploy/homebrew/tap/update.yml) are the tap's own files. After a change to
-either, copy it to the tap again.
+either, copy it to the tap again. The tap also has kvz's formula and workflow, which come from
+[kvz's repository](https://github.com/breezyindustries/kvz/blob/main/docs/releasing.md#homebrew-tap).
 
 ### When the tap is behind
 
